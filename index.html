@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Task Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Smart Task Board</h1>
+
+  <div class="input-area">
+    <input id="taskTitle" placeholder="Task title" />
+
+    <select id="taskStatus">
+      <option value="backlog">Backlog</option>
+      <option value="in-progress">In Progress</option>
+      <option value="done">Done</option>
+    </select>
+
+    <select id="taskPriority">
+      <option value="Low">Low</option>
+      <option value="Medium">Medium</option>
+      <option value="High">High</option>
+    </select>
+
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <div class="board">
+
+    <div class="column">
+      <h2>Backlog</h2>
+      <div class="task-list" id="backlog"></div>
+    </div>
+
+    <div class="column">
+      <h2>In Progress</h2>
+      <div class="task-list" id="in-progress"></div>
+    </div>
+
+    <div class="column">
+      <h2>Done</h2>
+      <div class="task-list" id="done"></div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
